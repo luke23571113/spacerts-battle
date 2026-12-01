@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>The new look: one capital ship</title>
+    <style>html,body{color:#e8e6e1;background:#000;height:100%;margin:0;font:13px/1.45 system-ui,sans-serif;overflow:hidden}canvas{cursor:grab;width:100%;height:100%;display:block;position:fixed;inset:0}canvas.turning{cursor:grabbing}#hud{background:#080a0e9e;border:1px solid #e8e6e124;border-radius:6px;max-width:560px;padding:10px 12px;position:fixed;bottom:16px;left:16px}body[data-hud=off] #hud{display:none}h1{margin:0 0 4px;font-size:14px;font-weight:600}p{color:#b9c4d6;margin:0 0 6px}.row{flex-wrap:wrap;align-items:center;gap:6px;display:flex}button{font:inherit;color:inherit;cursor:pointer;background:#e8e6e114;border:1px solid #e8e6e138;border-radius:4px;padding:3px 9px}button[aria-pressed=true]{background:#e8e6e13d}button:focus-visible{outline-offset:1px;outline:2px solid #9fc4ff}#rate{font-variant-numeric:tabular-nums;color:#b9c4d6;margin-left:auto}</style>
+    <script type="module" crossorigin src="../../assets/demos-look-DdAGsoY0.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/thing-BqZgMrYu.js">
+    <link rel="modulepreload" crossorigin href="../../assets/data--_w42_I3.js">
+    <link rel="modulepreload" crossorigin href="../../assets/ships-BheLDOpq.js">
+    <link rel="modulepreload" crossorigin href="../../assets/effects-DWETbeNh.js">
+    <link rel="modulepreload" crossorigin href="../../assets/stage-vJmf2RZ_.js">
+  </head>
+  <body>
+    <canvas id="view" aria-label="One capital ship, a kilometre long, in front of the planet, with a flight of fighters beside it"></canvas>
+    <section id="hud" aria-label="The view">
+      <h1>The new look: one capital ship, a kilometre long</h1>
+      <p>Drag to orbit. Scroll to zoom, from the whole ship down to the hull. A and D slide along the hull.</p>
+      <div class="row">
+        <button type="button" data-view="whole">Whole ship</button>
+        <button type="button" data-view="hull">Hull</button>
+        <button type="button" data-view="engines">Engines</button>
+        <button type="button" data-view="firing">Firing</button>
+        <button type="button" id="fleet">Other fleet</button>
+        <button type="button" id="pause" aria-pressed="false">Pause</button>
+        <span id="rate" role="status" aria-live="off">measuring the frame rate</span>
+      </div>
+    </section>
+  </body>
+</html>

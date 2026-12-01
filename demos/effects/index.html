@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Effects demo · Space battle</title>
+    <style>html,body{color:#e8e6e1;background:#000;height:100%;margin:0;font:13px/1.45 system-ui,sans-serif;overflow:hidden}canvas{width:100vw;height:100vh;display:block}body[data-hud=off] .panel{display:none}.panel{background:#0a0d14c7;border:1px solid #e8e6e124;border-radius:8px;padding:12px 14px;position:fixed}#hud{width:268px;top:16px;left:16px}#legend{width:236px;top:16px;right:16px}h1{margin:0 0 8px;font-size:14px;font-weight:600}dl{font-variant-numeric:tabular-nums;grid-template-columns:1fr auto;gap:2px 12px;margin:0 0 10px;display:grid}dt{color:#a9adb6}dd{text-align:right;margin:0}.controls{flex-wrap:wrap;gap:6px;display:flex}button{font:inherit;color:inherit;cursor:pointer;background:#e8e6e114;border:1px solid #e8e6e138;border-radius:6px;padding:4px 9px}button:hover{background:#e8e6e129}button:focus-visible{outline-offset:2px;outline:2px solid #3ca8ff}button[aria-pressed=true]{background:#ff7a3c2e;border-color:#ff7a3c}ul{margin:0;padding:0;list-style:none}li{align-items:center;gap:8px;padding:1px 0;display:flex}.chip{border-radius:2px;flex:none;width:18px;height:4px}</style>
+    <script type="module" crossorigin src="../../assets/demos-effects-DhD7s0eT.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/thing-BqZgMrYu.js">
+    <link rel="modulepreload" crossorigin href="../../assets/ships-BheLDOpq.js">
+    <link rel="modulepreload" crossorigin href="../../assets/effects-DWETbeNh.js">
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <section id="hud" class="panel" aria-label="Effects demo">
+      <h1>Effects demo</h1>
+      <dl>
+        <dt>Battle time</dt>
+        <dd id="time">0.0 s</dd>
+        <dt>Shots in the snapshot</dt>
+        <dd id="shots">0</dd>
+        <dt>Effects batches drawn</dt>
+        <dd id="calls">0 of 8</dd>
+        <dt>Instances drawn</dt>
+        <dd id="drawn">0</dd>
+        <dt>Skipped for the budget</dt>
+        <dd id="skipped">0</dd>
+        <dt>Effects script, a frame</dt>
+        <dd id="frame">0.00 ms</dd>
+      </dl>
+      <div class="controls">
+        <button id="normal" type="button">200 shots</button>
+        <button id="stress" type="button">Stress: 10,000 shots</button>
+        <button id="pause" type="button" aria-pressed="false">Pause</button>
+        <button id="slow" type="button" aria-pressed="false">Quarter speed</button>
+      </div>
+    </section>
+    <section id="legend" class="panel" aria-label="What is on screen">
+      <h1>What is on screen</h1>
+      <ul>
+        <li><span class="chip" style="background: #ff7a3c"></span>Kinetic shots: tracer streams</li>
+        <li><span class="chip" style="background: #ffe680"></span>Point defence: streams of dots</li>
+        <li><span class="chip" style="background: #3ca8ff"></span>Lasers: thin beams that light the hull</li>
+        <li><span class="chip" style="background: #c9d2e0"></span>Missiles: bright heads on smoke</li>
+        <li><span class="chip" style="background: #40b3ff"></span>Shields: flare where hit, collapse</li>
+        <li><span class="chip" style="background: #ff9e38"></span>Hits: a few sparks on the section</li>
+        <li><span class="chip" style="background: #ff5a1f"></span>Explosions: a flash and a few pieces</li>
+        <li><span class="chip" style="background: #8fb8ff"></span>Engine burns, long behind capital ships</li>
+      </ul>
+    </section>
+  </body>
+</html>
